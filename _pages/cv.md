@@ -54,13 +54,6 @@ Machine-learning accelerators, computer arithmetic, agentic hardware-design flow
 - {% include organization-logo.html name="ntu" %} **NTU CoE Competitive Seed Grant**, S&#36;50K (Jan--March 2013)
 - {% include organization-logo.html name="ntu" %} **NTU SCE Startup Grant**, S&#36;100K (3 years)
 
-## Preprints
-
-[[PDF]](./publications/protocol-independent-transport_arxiv-2026.pdf)
-**"A Protocol-Independent Transport Architecture"** <br>
-Kimiya Mohammadtaheri, David Gao, Samuel Zhang, Matthew Chen, Eric Su, Pengyu Ji, Saad Syed, Chris Neely, Mario Baldi, <u>Nachiket Kapre</u>, Mina Tahmasbi Arashloo <br>
-_arXiv:2605.02210_, May 2026 <br>
-
 ## Journal Publications
 
 [[PDF]](./publications/hopliteml_trets-2022.pdf) [<i class="fa-brands fa-github" aria-hidden="true"></i>](https://github.com/watcag/hoplite-ml){: .cv-code-link aria-label="GitHub repository: HopliteML" }
@@ -127,6 +120,25 @@ Karl Papadantonakis, <u>Nachiket Kapre</u>, Stephanie Chan, and André DeHon <br
 _IEEE Transactions on Computers_, February 2009. <br>
 
 ## Conference/Workshop Publications (Full Papers)
+
+**"Wild Card: A Tensor Block for NVFP4, HiFloat4, and MX"** <br>
+Emir Guevara, Jehanzeb Mirza, Matt Craighead, Chris Babecki, <u>Nachiket Kapre</u> <br>
+_ACM/SIGDA International Symposium on Field-Programmable Gate Arrays_, Mar 2027 <br>
+
+[[PDF]](./publications/protocol-independent-transport_arxiv-2026.pdf)
+**"A Protocol-Independent Transport Architecture"** <br>
+Kimiya Mohammadtaheri, David Gao, Samuel Zhang, Matthew Chen, Eric Su, Pengyu Ji, Saad Syed, Chris Neely, Mario Baldi, <u>Nachiket Kapre</u>, Mina Tahmasbi Arashloo <br>
+_USENIX Symposium on Networked Systems Design and Implementation_, Apr 2027 (arXiv:2605.02210) <br>
+
+[[PDF]](./publications/rings-of-kafrene_date-2027.pdf)
+**"Rings of Kafrene: Augmenting Achronix FPGA NoC Rings with 2D Switching"** <br>
+Gavin Lusby, <u>Nachiket Kapre</u> <br>
+_Design, Automation, and Test in Europe_, Mar 2027 <br>
+
+[[PDF]](./publications/fpga-bench_date-2027.pdf)
+**"FPGA-Bench: Evaluating Coding-Agent Systems Across the FPGA Stack"** <br>
+Emir Guevara, Jehanzeb Mirza, <u>Nachiket Kapre</u> <br>
+_Design, Automation, and Test in Europe_, Mar 2027 <br>
 
 [[PDF]](./publications/jack-of-all-scales_fpl-2026.pdf) [<i class="fa-brands fa-github" aria-hidden="true"></i>](https://github.com/boutros-lab/fpga-mxfp){: .cv-code-link aria-label="GitHub repository: FPGA MXFP" }
 **"Jack of All Scales: A Versatile FPGA Tensor Block for MXFP Precisions"** <br>
