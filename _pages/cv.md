@@ -128,17 +128,17 @@ _IEEE Transactions on Computers_, February 2009. <br>
 
 ## Conference/Workshop Publications (Full Papers)
 
-**"Transport Programs: Specifying The Missing Layer Between Protocols and Stacks"** <br>
+**"Transport Programs: Specifying The Missing Layer Between Protocols and Stacks"** (Accepted, forthcoming) <br>
 Pedro Vitor Valenca Mizuno, Kimiya Mohammadtaheri, Chris Neely, Linfan Qian, Andrew Qiu, Ashely Shen, Joshua Johnson, Danny Akbarzadeh, Mario Baldi, Ahmed Saeed, <u>Nachiket Kapre</u>, Mina Tahmasbi Arashloo <br>
 _USENIX Symposium on Networked Systems Design and Implementation_, May 2027 <br>
 
 [[PDF]](./publications/rings-of-kafrene_date-2027.pdf)
-**"Rings of Kafrene: Augmenting Achronix FPGA NoC Rings with 2D Switching"** <br>
+**"Rings of Kafrene: Augmenting Achronix FPGA NoC Rings with 2D Switching"** (Accepted, forthcoming) <br>
 Gavin Lusby, <u>Nachiket Kapre</u> <br>
 _Design, Automation, and Test in Europe_, Mar 2027 <br>
 
 [[PDF]](./publications/fpga-bench_date-2027.pdf)
-**"FPGA-Bench: Evaluating Coding-Agent Systems Across the FPGA Stack"** <br>
+**"FPGA-Bench: Evaluating Coding-Agent Systems Across the FPGA Stack"** (Accepted, forthcoming) <br>
 Emir Guevara, Jehanzeb Mirza, <u>Nachiket Kapre</u> <br>
 _Design, Automation, and Test in Europe_, Mar 2027 <br>
 
@@ -452,7 +452,7 @@ _IEEE Symposium on Field-Programmable Custom Computing Machines_, April 2004. <b
 
 ## Conference Publications (Short Papers)
 
-**"Wild Card: A Tensor Block for NVFP4, HiFloat4, and MX"** <br>
+**"Wild Card: A Tensor Block for NVFP4, HiFloat4, and MX"** (Accepted, forthcoming) <br>
 Jehanzeb Mirza, Emir Guevara, Matt Craighead, Chris Babecki, <u>Nachiket Kapre</u> <br>
 _ACM/SIGDA International Symposium on Field-Programmable Gate Arrays_, Mar 2027 <br>
 
@@ -630,15 +630,13 @@ U.S. Patent No. [7,991,817 B2](https://patents.google.com/patent/US7991817B2/en)
 **Current Waterloo PhD**<br>
 Emir Guevara (Fall 2025--present) <br>
 Ahmed Elsousy (Fall 2025--present; co-supervised with Andrew Boutros) <br>
-Thomas Badros (Fall 2025--present; co-supervised with Andrew Boutros) <br>
-
-**Current Waterloo MASc**<br>
-Jehanzeb Mirza (Winter 2023--present; co-supervised with Vincent Gaudet), Queen Elizabeth II Graduate Scholarship in Science and Technology (QEII-GSST) recipient <br>
+Thomas Badros (Winter 2026--present; co-supervised with Andrew Boutros) <br>
 
 **Past Waterloo PhD**<br>
 Gurshaant Malik (2017-2025): _Learning Design Parameters to Build Application Customizable Network-on-Chips for FPGAs_ <br>
 
 **Past Waterloo MASc**<br>
+Jehanzeb Mirza (2024--2026; co-supervised with Vincent Gaudet), Queen Elizabeth II Graduate Scholarship in Science and Technology (QEII-GSST) recipient: _Neural Surrogate Optimization for Automated Transistor Sizing_ <br>
 Marat Bekmyrza (2021--2025; co-supervised with Hiren Patel): _Language Model Inference on FPGA with Integer-only Operations_ <br>
 Aravind Vellora Valayapara (2021--2023; co-supervised with Seyed Zahedi): _Fairness Notions on Hardware Resource Configuration_ <br>
 Mohammad Hadi Omidi (2021--2024; co-supervised with Seyed Zahedi): _Fair and Efficient Resource Scheduling in Heterogeneous Multi-Agent Systems_ <br>
@@ -728,9 +726,9 @@ Winter 2011, Imperial College London, _DoC: Custom Computing_ <br>
 
 ## Professional Experience
 
-{% include organization-logo.html name="waterloo" %} **University of Waterloo**, Professor (2026-present)<br>
-{% include organization-logo.html name="tenstorrent" %} **Tenstorrent LLC**, Visiting Fellow (January 2026--present)<br>
-{% include organization-logo.html name="waterloo" %} **University of Waterloo**, Associate Professor (2020-2026)<br>
+{% include organization-logo.html name="waterloo" %} **University of Waterloo**, Professor (July 2026--present)<br>
+{% include organization-logo.html name="tenstorrent" %} **Tenstorrent LLC**, Visiting Fellow (January 2026--present; concurrent with 2026 sabbatical)<br>
+{% include organization-logo.html name="waterloo" %} **University of Waterloo**, Associate Professor (July 2020--June 2026)<br>
 {% include organization-logo.html name="xilinx" %}{% include organization-logo.html name="amd" %} **Xilinx Labs (now part of AMD Research)**, Research Director, Singapore (January 2022-February 2023; leave of absence from Waterloo)<br>
 {% include organization-logo.html name="waterloo" %} **University of Waterloo**, Assistant Professor (2016-2020)<br>
 {% include organization-logo.html name="ntu" %} **Nanyang Technological University**, Assistant Professor (Oct 2012-Sep 2016)<br>
