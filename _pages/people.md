@@ -15,16 +15,13 @@ The **Waterloo Configurable Architectures Group (WatCAG)** works across computer
 
 - **Emir Guevara** · PhD, Fall 2025–present
 - **Ahmed Elsousy** · PhD, Fall 2025–present · co-supervised with Andrew Boutros
-- **Thomas Badros** · PhD, Fall 2025–present · co-supervised with Andrew Boutros
-
-## Current MASc Students
-
-- **Jehanzeb Mirza** · MASc, Winter 2023–present · co-supervised with Vincent Gaudet · Queen Elizabeth II Graduate Scholarship in Science and Technology recipient
+- **Thomas Badros** · PhD, Winter 2026–present · co-supervised with Andrew Boutros
 
 ## Graduate Alumni
 
 ### University of Waterloo
 
+- **Jehanzeb Mirza**, MASc (2024–2026), co-supervised with Vincent Gaudet · Queen Elizabeth II Graduate Scholarship in Science and Technology recipient · _Neural Surrogate Optimization for Automated Transistor Sizing_
 - **Gurshaant Malik**, PhD (2017–2025) · _Learning Design Parameters to Build Application Customizable Network-on-Chips for FPGAs_
 - **Marat Bekmyrza**, MASc (2021–2025), co-supervised with Hiren Patel · _Language Model Inference on FPGA with Integer-only Operations_
 - **Mohammad Hadi Omidi**, MASc (2021–2024), co-supervised with Seyed Zahedi · _Fair and Efficient Resource Scheduling in Heterogeneous Multi-Agent Systems_

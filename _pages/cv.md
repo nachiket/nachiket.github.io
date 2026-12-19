@@ -54,6 +54,13 @@ Machine-learning accelerators, computer arithmetic, agentic hardware-design flow
 - {% include organization-logo.html name="ntu" %} **NTU CoE Competitive Seed Grant**, S&#36;50K (Jan--March 2013)
 - {% include organization-logo.html name="ntu" %} **NTU SCE Startup Grant**, S&#36;100K (3 years)
 
+## Preprints
+
+[[PDF]](./publications/protocol-independent-transport_arxiv-2026.pdf)
+**"A Protocol-Independent Transport Architecture"** <br>
+Kimiya Mohammadtaheri, David Gao, Samuel Zhang, Matthew Chen, Eric Su, Pengyu Ji, Saad Syed, Chris Neely, Mario Baldi, <u>Nachiket Kapre</u>, Mina Tahmasbi Arashloo <br>
+_arXiv:2605.02210_, May 2026 <br>
+
 ## Journal Publications
 
 [[PDF]](./publications/hopliteml_trets-2022.pdf) [<i class="fa-brands fa-github" aria-hidden="true"></i>](https://github.com/watcag/hoplite-ml){: .cv-code-link aria-label="GitHub repository: HopliteML" }
@@ -121,14 +128,9 @@ _IEEE Transactions on Computers_, February 2009. <br>
 
 ## Conference/Workshop Publications (Full Papers)
 
-**"Wild Card: A Tensor Block for NVFP4, HiFloat4, and MX"** <br>
-Emir Guevara, Jehanzeb Mirza, Matt Craighead, Chris Babecki, <u>Nachiket Kapre</u> <br>
-_ACM/SIGDA International Symposium on Field-Programmable Gate Arrays_, Mar 2027 <br>
-
-[[PDF]](./publications/protocol-independent-transport_arxiv-2026.pdf)
-**"A Protocol-Independent Transport Architecture"** <br>
-Kimiya Mohammadtaheri, David Gao, Samuel Zhang, Matthew Chen, Eric Su, Pengyu Ji, Saad Syed, Chris Neely, Mario Baldi, <u>Nachiket Kapre</u>, Mina Tahmasbi Arashloo <br>
-_USENIX Symposium on Networked Systems Design and Implementation_, Apr 2027 (arXiv:2605.02210) <br>
+**"Transport Programs: Specifying The Missing Layer Between Protocols and Stacks"** <br>
+Pedro Vitor Valenca Mizuno, Kimiya Mohammadtaheri, Chris Neely, Linfan Qian, Andrew Qiu, Ashely Shen, Joshua Johnson, Danny Akbarzadeh, Mario Baldi, Ahmed Saeed, <u>Nachiket Kapre</u>, Mina Tahmasbi Arashloo <br>
+_USENIX Symposium on Networked Systems Design and Implementation_, May 2027 <br>
 
 [[PDF]](./publications/rings-of-kafrene_date-2027.pdf)
 **"Rings of Kafrene: Augmenting Achronix FPGA NoC Rings with 2D Switching"** <br>
@@ -449,6 +451,10 @@ André DeHon, Joshua Adams, Michael deLorimier, <u>Nachiket Kapre</u>, Yuki Mats
 _IEEE Symposium on Field-Programmable Custom Computing Machines_, April 2004. <br>
 
 ## Conference Publications (Short Papers)
+
+**"Wild Card: A Tensor Block for NVFP4, HiFloat4, and MX"** <br>
+Jehanzeb Mirza, Emir Guevara, Matt Craighead, Chris Babecki, <u>Nachiket Kapre</u> <br>
+_ACM/SIGDA International Symposium on Field-Programmable Gate Arrays_, Mar 2027 <br>
 
 [[PDF]](./publications/cocotb-pynq_fpl-2025.pdf) [<i class="fa-brands fa-github" aria-hidden="true"></i>](https://github.com/watcag/cocotbpynq){: .cv-code-link aria-label="GitHub repository: Cocotb-PYNQ" }
 **"Cocotb-Pynq: Co-simulating Python+RTL
