@@ -636,7 +636,7 @@ Thomas Badros (Winter 2026--present; co-supervised with Andrew Boutros) <br>
 Gurshaant Malik (2017-2025): _Learning Design Parameters to Build Application Customizable Network-on-Chips for FPGAs_ <br>
 
 **Past Waterloo MASc**<br>
-Jehanzeb Mirza (2024--2026; co-supervised with Vincent Gaudet), Queen Elizabeth II Graduate Scholarship in Science and Technology (QEII-GSST) recipient: _Neural Surrogate Optimization for Automated Transistor Sizing_ <br>
+Jehanzeb Mirza (2024--2026), Queen Elizabeth II Graduate Scholarship in Science and Technology (QEII-GSST) recipient: _Neural Surrogate Optimization for Automated Transistor Sizing_ <br>
 Marat Bekmyrza (2021--2025; co-supervised with Hiren Patel): _Language Model Inference on FPGA with Integer-only Operations_ <br>
 Aravind Vellora Valayapara (2021--2023; co-supervised with Seyed Zahedi): _Fairness Notions on Hardware Resource Configuration_ <br>
 Mohammad Hadi Omidi (2021--2024; co-supervised with Seyed Zahedi): _Fair and Efficient Resource Scheduling in Heterogeneous Multi-Agent Systems_ <br>
